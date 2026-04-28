@@ -1,0 +1,10 @@
+import api from './api';
+export const getDashboardStats = () => api.get('/admin/dashboard/stats');
+export const getAllStudents = (params) => api.get('/admin/students', { params });
+export const getStudentById = (id) => api.get(`/admin/students/${id}`);
+export const createUser = (data) => api.post('/admin/users', data);
+export const deleteUser = (id) => api.delete(`/admin/users/${id}`);
+export const getAllCourses = () => api.get('/courses');
+export const createCourse = (data) => api.post('/courses', data);
+export const updateCourse = (id, data) => api.put(`/courses/${id}`, data);
+export const deleteCourse = (id) => api.delete(`/courses/${id}`);

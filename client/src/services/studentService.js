@@ -1,0 +1,11 @@
+import api from './api';
+export const getProfile = () => api.get('/students/profile');
+export const updateProfile = (data) => api.put('/students/profile', data);
+export const getCourses = () => api.get('/students/courses');
+export const getAttendance = () => api.get('/students/attendance');
+export const getExamResults = () => api.get('/students/exam/results');
+export const getLibraryIssues = () => api.get('/students/library');
+export const registerCourse = (courseId) => api.post('/students/registration', { courseId });
+export const dropCourse = (courseId) => api.delete(`/students/registration/${courseId}`);
+export const getAllCourses = () => api.get('/courses');
+export const getLibraryBooks = (q = '') => api.get(`/library/books?q=${q}`);
